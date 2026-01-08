@@ -1,0 +1,27 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.grid-box {
+    width: 60%;
+    height: 400px;
+    background-color: blueviolet;
+    border: 3px solid black;
+    margin-inline: auto;
+    margin-block: 50px 0px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+.grid-card {
+    height: 100px;
+    width: 30%;
+    background-color: brown;
+    border: 3px solid rgb(226, 148, 174);
+    text-align: center;
+}
